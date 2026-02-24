@@ -1,0 +1,221 @@
+*{
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: Tahoma, Arial, sans-serif;
+  }
+  
+  body{
+	background: #eee;
+	padding: 24px;
+  }
+  
+  .page{
+	max-width: 980px;
+	margin: auto;
+	background: #f7f1e8;
+	border-radius: 14px;
+	border: 1px solid #e3d7c6;
+	overflow: hidden;
+  }
+  
+  /* ===== هدر ===== */
+  .header{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 18px;
+	padding: 26px;
+	background: linear-gradient(270deg, #f7f1e8 60%, #d9b49a 60%);
+  }
+  
+  .header-left{
+	flex: 1;
+  }
+  
+  .name{
+	font-size: 42px;
+	color: #3b2c23;
+  }
+  
+  .name span{
+	display: block;
+	font-weight: bold;
+  }
+  
+  .job-title{
+	margin-top: 8px;
+	font-weight: bold;
+	color: #5a4335;
+  }
+  
+  .contact{
+	list-style: none;
+	margin-top: 14px;
+	display: grid;
+	gap: 8px;
+	font-size: 14px;
+	color: #5a4335;
+  }
+  
+  .header-right{
+	width: 170px;
+	display: flex;
+	justify-content: center;
+  }
+  
+  .avatar{
+	width: 140px;
+	height: 140px;
+	border-radius: 50%;
+	background: rgba(255,255,255,0.4);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border: 6px solid rgba(255,255,255,0.5);
+  }
+  
+  .avatar img{
+	width: 125px;
+	height: 125px;
+	border-radius: 50%;
+	object-fit: cover;
+  }
+  
+  /* ===== محتوا ===== */
+  .content{
+	display: grid;
+	grid-template-columns: 1.2fr 1fr;
+	gap: 18px;
+	padding: 24px;
+  }
+  
+  .col{
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+  }
+  
+  .card{
+	background: rgba(255,255,255,0.5);
+	border-radius: 14px;
+	padding: 16px;
+	border: 1px solid rgba(90,67,53,0.15);
+  }
+  
+  .section-title{
+	display: inline-block;
+	padding: 8px 14px;
+	background: #e6c9b2;
+	border-radius: 999px;
+	margin-bottom: 12px;
+	font-size: 14px;
+	color: #3b2c23;
+  }
+  
+  .paragraph,
+  .item-text{
+	font-size: 13px;
+	line-height: 1.9;
+	color: #5a4335;
+  }
+  
+  .item{
+	padding: 10px 0;
+	border-bottom: 1px dashed rgba(90,67,53,0.25);
+  }
+  
+  .item:last-child{
+	border-bottom: none;
+  }
+  
+  .year{
+	font-size: 13px;
+	color: #6a5140;
+  }
+  
+  .item-title{
+	font-size: 15px;
+	margin: 6px 0;
+	color: #3b2c23;
+  }
+  
+  /* ===== مهارت‌ها ===== */
+  .skill{
+	display: grid;
+	grid-template-columns: 100px 1fr;
+	gap: 10px;
+	align-items: center;
+	margin: 10px 0;
+	font-size: 13px;
+  }
+  
+  .bar{
+	height: 10px;
+	background: rgba(90,67,53,0.2);
+	border-radius: 999px;
+  }
+  
+  .fill{
+	height: 100%;
+	background: #6b4b3b;
+	border-radius: 999px;
+  }
+  
+  .w80{width:80%;}
+  .w70{width:70%;}
+  .w60{width:60%;}
+  .w75{width:75%;}
+  .w50{width:50%;}
+  
+  /* ===== سابقه کاری ===== */
+  .exp{
+	padding: 10px 0;
+	border-bottom: 1px dashed rgba(90,67,53,0.25);
+  }
+  
+  .exp:last-child{
+	border-bottom: none;
+  }
+  
+  .exp-head{
+	display: flex;
+	align-items: center;
+	gap: 10px;
+  }
+  
+  .exp-date{
+	font-weight: bold;
+	font-size: 13px;
+	color: #6a5140;
+  }
+  
+  .dot{
+	width: 10px;
+	height: 10px;
+	background: #6b4b3b;
+	border-radius: 50%;
+  }
+  
+  /* ===== فوتر ===== */
+  .footer{
+	padding: 14px 24px;
+	text-align: center;
+	font-size: 12px;
+	color: #6a5140;
+	border-top: 1px solid rgba(90,67,53,0.15);
+  }
+  
+  /* ===== موبایل ===== */
+  @media(max-width:800px){
+	.header{
+	  flex-direction: column;
+	  text-align: center;
+	  background: #f7f1e8;
+	}
+  
+	.content{
+	  grid-template-columns: 1fr;
+	}
+  }
+  
